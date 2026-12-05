@@ -1,0 +1,874 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nisa Hannan | Software Engineering Student</title>
+
+    <meta name="description" content="Nisa Hannan's personal portfolio showcasing projects, skills, education and experience.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <nav class="navbar container">
+            <a href="#home" class="logo">Nisa<span>.</span></a>
+
+            <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-content container">
+
+            <div class="hero-text">
+                <span class="hero-label">
+                    <i class="fas fa-circle"></i> Available for learning opportunities
+                </span>
+
+                <h1>Hello, I'm <span>Nisa Hannan</span></h1>
+
+                <h2 class="hero-subtitle">
+                    I'm a <span id="typing-text"></span><span class="cursor">|</span>
+                </h2>
+
+                <p>
+                    A Software Engineering student at Daffodil International University,
+                    passionate about technology, programming and creating meaningful
+                    digital solutions.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn primary-btn">Explore My Projects</a>
+                    <a href="#contact" class="btn secondary-btn">Contact Me</a>
+                </div>
+
+                <div class="social-links">
+                    <a href="https://github.com/nisa-upo" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/nisa-hannan-4a6b6b323/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+
+                    <a href="mailto:251-35-104@diu.edu.bd" aria-label="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <div class="image-glow"></div>
+                <img src="images/profile.jpg" alt="Nisa Hannan">
+                <div class="floating-card">
+                    <i class="fas fa-code"></i>
+                    <span>Learning. Building. Growing.</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="section" id="about">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="section-tag">GET TO KNOW ME</span>
+                <h2>About <span>Me</span></h2>
+                <p>A little about who I am and what I do.</p>
+            </div>
+
+            <div class="about-grid">
+
+                <div class="about-text">
+                    <h3>Turning curiosity into code.</h3>
+
+                    <p>
+                        I am Nisa Hannan, a Software Engineering student at
+                        Daffodil International University. I enjoy learning
+                        programming, exploring new technologies and working
+                        on projects that solve real-world problems.
+                    </p>
+
+                    <p>
+                        My academic journey has helped me develop an interest
+                        in software development, problem-solving and teamwork.
+                        I believe that every project is an opportunity to learn
+                        something new and improve my skills.
+                    </p>
+
+                    <p>
+                        Outside academics, I enjoy participating in activities,
+                        learning new things and challenging myself to grow.
+                    </p>
+
+                    <a href="#contact" class="text-link">Let's connect <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="about-info">
+
+                    <div class="info-card">
+                        <i class="fas fa-user-graduate"></i>
+                        <div>
+                            <h4>Department</h4>
+                            <p>Software Engineering</p>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <i class="fas fa-university"></i>
+                        <div>
+                            <h4>University</h4>
+                            <p>Daffodil International University</p>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <i class="fas fa-layer-group"></i>
+                        <div>
+                            <h4>Current Semester</h4>
+                            <p>6th Semester</p>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Bangladesh</p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- DEVELOPER TERMINAL -->
+    <section class="section terminal-section" id="developer-terminal">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="section-tag">A DEVELOPER'S CORNER</span>
+                <h2>Behind the <span>Code</span></h2>
+                <p>A little introduction from my developer side.</p>
+            </div>
+
+            <div class="terminal-box">
+
+                <div class="terminal-header">
+                    <div class="terminal-controls">
+                        <span class="terminal-dot red"></span>
+                        <span class="terminal-dot yellow"></span>
+                        <span class="terminal-dot green"></span>
+                    </div>
+                    <span class="terminal-title">nisa@portfolio:~</span>
+                </div>
+
+                <div class="terminal-content">
+
+                    <p><span class="terminal-command">$ whoami</span></p>
+                    <p class="terminal-output">Nisa Hannan</p>
+
+                    <p><span class="terminal-command">$ education</span></p>
+                    <p class="terminal-output">Software Engineering Student at DIU</p>
+
+                    <p><span class="terminal-command">$ interests</span></p>
+                    <p class="terminal-output">Web Development, Programming, Problem Solving</p>
+
+                    <p><span class="terminal-command">$ current_goal</span></p>
+                    <p class="terminal-output">Learning, building and improving every day.</p>
+
+                    <p><span class="terminal-command">$ status</span></p>
+                    <p class="terminal-success">Currently building my future, one project at a time.</p>
+
+                    <p><span class="terminal-command">$ <span class="terminal-blink">_</span></span></p>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- EDUCATION SECTION -->
+    <section class="section" id="education">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="section-tag">MY ACADEMIC BACKGROUND</span>
+                <h2>My <span>Education</span></h2>
+                <p>The foundation of my learning journey.</p>
+            </div>
+
+            <div class="education-grid">
+
+                <div class="education-card">
+                    <span class="education-year">2024 - Present</span>
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>BSc in Software Engineering</h3>
+                    <h4>Daffodil International University</h4>
+                    <p>Currently pursuing my undergraduate degree.</p>
+                    <span class="education-result">CGPA: 3.98</span>
+                </div>
+
+                <div class="education-card">
+                    <span class="education-year">2023</span>
+                    <i class="fas fa-school"></i>
+                    <h3>Higher Secondary Certificate</h3>
+                    <h4>Govt. K.C. College, Jhenaidah</h4>
+                    <p>Group: Science</p>
+                    <span class="education-result">GPA: 5.00</span>
+                </div>
+
+                <div class="education-card">
+                    <span class="education-year">2021</span>
+                    <i class="fas fa-book-open"></i>
+                    <h3>Secondary School Certificate</h3>
+                    <h4>Jhenaidah Govt. Girls' High School</h4>
+                    <p>Group: Science</p>
+                    <span class="education-result">GPA: 5.00</span>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- MY JOURNEY -->
+    <section class="section journey-section" id="journey">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="section-tag">THE STORY SO FAR</span>
+                <h2>My <span>Journey</span></h2>
+                <p>Every step is part of my learning journey.</p>
+            </div>
+
+            <div class="journey-timeline">
+
+                <div class="journey-item">
+                    <div class="journey-year">2021</div>
+                    <div class="journey-content">
+                        <h3>Completed SSC</h3>
+                        <p>Completed secondary education from Jhenaidah Govt. Girls' High School.</p>
+                    </div>
+                </div>
+
+                <div class="journey-item">
+                    <div class="journey-year">2023</div>
+                    <div class="journey-content">
+                        <h3>Completed HSC</h3>
+                        <p>Completed higher secondary education from Govt. K.C. College, Jhenaidah.</p>
+                    </div>
+                </div>
+
+                <div class="journey-item">
+                    <div class="journey-year">2024</div>
+                    <div class="journey-content">
+                        <h3>Started University Life</h3>
+                        <p>Began my journey in Software Engineering at Daffodil International University.</p>
+                    </div>
+                </div>
+
+                <div class="journey-item">
+                    <div class="journey-year">2026</div>
+                    <div class="journey-content">
+                        <h3>Building and Exploring</h3>
+                        <p>Working on software projects, learning new technologies and developing my skills.</p>
+                    </div>
+                </div>
+
+                <div class="journey-item">
+                    <div class="journey-year">Future</div>
+                    <div class="journey-content">
+                        <h3>What's Next?</h3>
+                        <p>Continuing to learn, create useful solutions and grow as a software developer.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- SKILLS SECTION -->
+    <section class="section" id="skills">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="section-tag">WHAT I WORK WITH</span>
+                <h2>My <span>Skills</span></h2>
+                <p>Technologies and abilities I am developing.</p>
+            </div>
+
+            <div class="skills-grid">
+
+                <div class="skill-card">
+                    <i class="fab fa-html5"></i>
+                    <h3>HTML</h3>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fab fa-css3-alt"></i>
+                    <h3>CSS</h3>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fab fa-js"></i>
+                    <h3>JavaScript</h3>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fab fa-python"></i>
+                    <h3>Python</h3>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fas fa-code"></i>
+                    <h3>C Programming</h3>
+                    <span>Learning</span>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fab fa-java"></i>
+                    <h3>Java</h3>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fas fa-database"></i>
+                    <h3>SQL</h3>
+                    <span>Learning</span>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fas fa-file-excel"></i>
+                    <h3>Microsoft Office</h3>
+                </div>
+
+            </div>
+
+            <div class="soft-skills">
+                <h3>Soft Skills</h3>
+
+                <div class="soft-skill-list">
+                    <span>Communication</span>
+                    <span>Teamwork</span>
+                    <span>Presentation</span>
+                    <span>Problem Solving</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- PROJECTS SECTION -->
+    <section class="section" id="projects">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="section-tag">WHAT I HAVE BUILT</span>
+                <h2>My <span>Projects</span></h2>
+                <p>Some projects that represent my learning and practical experience.</p>
+            </div>
+
+            <div class="projects-grid">
+
+                <!-- PROJECT 1 -->
+                <div class="project-card">
+
+                    <div class="project-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+
+                    <span class="project-status">Capstone Project</span>
+
+                    <h3>Garage Service Management System</h3>
+
+                    <p>
+                        A console-based garage management system developed
+                        using C programming and file handling. It manages
+                        vehicle services, repair stages, spare parts usage,
+                        and invoice generation. Developed collaboratively
+                        by a team of three members.
+                    </p>
+
+                    <div class="project-insight">
+                        <p><strong>Problem:</strong> Managing garage services and invoices manually can be difficult.</p>
+                        <p><strong>Solution:</strong> A system to organize vehicle services, repair stages and invoices.</p>
+                        <p><strong>Learning:</strong> C programming, file handling and teamwork.</p>
+                    </div>
+
+                    <div class="project-tags">
+                        <span>C Programming</span>
+                        <span>File Handling</span>
+                        <span>Team Project</span>
+                    </div>
+
+                    <a href="https://github.com/nisa-upo/garage-service-management-system"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-link">
+                        <i class="fab fa-github"></i> View on GitHub
+                    </a>
+
+                </div>
+
+
+                <!-- PROJECT 2 -->
+                <div class="project-card">
+
+                    <div class="project-icon">
+                        <i class="fas fa-satellite"></i>
+                    </div>
+
+                    <span class="project-status">In Development</span>
+
+                    <h3>FieldForesight</h3>
+
+                    <p>
+                        An agricultural monitoring project exploring satellite
+                        data to support crop and field observation. The project
+                        uses Sentinel-2 satellite imagery and NDVI concepts
+                        to explore vegetation health.
+                    </p>
+
+                    <div class="project-insight">
+                        <p><strong>Problem:</strong> Monitoring field conditions can be challenging without useful data.</p>
+                        <p><strong>Approach:</strong> Exploring satellite imagery and vegetation indices.</p>
+                        <p><strong>Learning:</strong> Satellite data, NDVI and technology for agriculture.</p>
+                    </div>
+
+                    <div class="project-tags">
+                        <span>Satellite Data</span>
+                        <span>Sentinel-2</span>
+                        <span>NDVI</span>
+                    </div>
+
+                    <a href="YOUR_SECOND_GITHUB_LINK"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-link">
+                        <i class="fab fa-github"></i> View on GitHub
+                    </a>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- EXPERIENCE AND ACTIVITIES -->
+    <section class="section" id="experience">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="section-tag">BEYOND THE CLASSROOM</span>
+                <h2>Experience & <span>Activities</span></h2>
+                <p>Experiences that helped me grow beyond academics.</p>
+            </div>
+
+            <div class="experience-grid">
+
+                <div class="experience-card">
+                    <i class="fas fa-chalkboard-teacher"></i>
+                    <h3>Private Tutor</h3>
+                    <span>Teaching Experience</span>
+                    <p>
+                        Teaching primary school students and helping them
+                        understand their lessons through guidance and practice.
+                    </p>
+                </div>
+
+                <div class="experience-card">
+                    <i class="fas fa-bullhorn"></i>
+                    <h3>Campus Ambassador</h3>
+                    <span>English Olympiad · Jhenaidah</span>
+                    <p>
+                        Served as a campus ambassador and helped promote
+                        educational activities.
+                    </p>
+                </div>
+
+                <div class="experience-card">
+                    <i class="fas fa-newspaper"></i>
+                    <h3>Training Editor</h3>
+                    <span>Prothom Alo Bondhushova · Jhenaidah</span>
+                    <p>
+                        Served as a training editor and gained experience
+                        in communication and teamwork.
+                    </p>
+                </div>
+
+                <div class="experience-card">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Self-Defense Training</h3>
+                    <span>Training Achievement</span>
+                    <p>
+                        Completed a week-long self-defense training program
+                        to develop confidence and personal safety skills.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ACHIEVEMENTS AND CERTIFICATES -->
+    <section class="section" id="achievements">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="section-tag">MILESTONES & RECOGNITION</span>
+                <h2>Achievements & <span>Certificates</span></h2>
+                <p>Some learning experiences and events I have participated in.</p>
+            </div>
+
+            <div class="certificate-grid">
+
+                <div class="certificate-card">
+                    <div class="certificate-icon">
+                        <i class="fab fa-github"></i>
+                    </div>
+
+                    <h3>GitHub Dev Days 2026</h3>
+
+                    <p>
+                        Certificate of participation in a community-led
+                        initiative supported by GitHub and Microsoft.
+                    </p>
+
+                    <a href="certificates/github-dev-days.pdf"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="certificate-link">
+                        View Certificate <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+
+
+                <div class="certificate-card">
+                    <div class="certificate-icon">
+                        <i class="fas fa-calculator"></i>
+                    </div>
+
+                    <h3>DIU Mathematics Olympiad</h3>
+
+                    <p>
+                        Participated in the Preliminary Round of the
+                        Summer 2025 Mathematics Olympiad.
+                    </p>
+
+                    <a href="certificates/mathematics-olympiad.pdf"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="certificate-link">
+                        View Certificate <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+
+
+                <div class="certificate-card">
+                    <div class="certificate-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+
+                    <h3>DIU Code Trap Programming Contest</h3>
+
+                    <p>
+                        Certificate of participation in the Spring 2025
+                        programming contest.
+                    </p>
+
+                    <a href="certificates/code-trap.pdf"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="certificate-link">
+                        View Certificate <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- CURRENTLY EXPLORING -->
+    <section class="section exploring-section" id="exploring">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="section-tag">ALWAYS LEARNING</span>
+                <h2>Currently <span>Exploring</span></h2>
+                <p>Areas I am curious about and want to explore further.</p>
+            </div>
+
+            <div class="exploring-grid">
+
+                <div class="exploring-card">
+                    <i class="fas fa-code"></i>
+                    <h3>Web Development</h3>
+                    <p>Creating responsive and user-friendly websites.</p>
+                    <span>Learning & Practicing</span>
+                </div>
+
+                <div class="exploring-card">
+                    <i class="fas fa-brain"></i>
+                    <h3>Artificial Intelligence</h3>
+                    <p>Exploring how intelligent systems can solve real-world problems.</p>
+                    <span>Exploring</span>
+                </div>
+
+                <div class="exploring-card">
+                    <i class="fas fa-satellite"></i>
+                    <h3>Satellite Technology</h3>
+                    <p>Learning about satellite data and its applications in agriculture.</p>
+                    <span>Project Interest</span>
+                </div>
+
+                <div class="exploring-card">
+                    <i class="fas fa-laptop-code"></i>
+                    <h3>Software Engineering</h3>
+                    <p>Improving my skills in programming and software development.</p>
+                    <span>Continuous Learning</span>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+<!-- BEYOND THE CODE SECTION -->
+<section class="beyond-section" id="beyond">
+    <div class="section-heading">
+        <span class="section-tag">LIFE OUTSIDE SOFTWARE</span>
+        <h2>Beyond the <span>Code.</span></h2>
+        <p>
+            A little more about my interests, experiences,
+            and the things that inspire me outside technology.
+        </p>
+    </div>
+
+    <!-- TRAVEL -->
+    <div class="life-card travel-card">
+        <div class="life-image">
+            <img src="life/travel.jpg" alt="Travel and exploration">
+        </div>
+
+        <div class="life-content">
+            <span class="life-label">TRAVEL & EXPLORATION</span>
+            <h3>Collecting Places, Memories & Stories</h3>
+
+            <p>
+                Travelling has always been one of my biggest interests.
+                I enjoy exploring new places, experiencing different
+                cultures, meeting people, and collecting memories.
+            </p>
+
+            <p>
+                In Bangladesh, I have visited Sundarbans, Cox's Bazar,
+                Sylhet, Chattogram, Khulna, Rajshahi, Sajek,
+                Khagrachari, Bandarban, and many other places.
+            </p>
+
+            <p>
+                My international travels include Gangtok and Darjeeling
+                in India, and Thailand.
+            </p>
+
+            <div class="travel-tags">
+                <span>Bangladesh</span>
+                <span>India</span>
+                <span>Thailand</span>
+                <span>Adventure</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- WALKATHON -->
+    <div class="life-card">
+        <div class="life-image">
+            <img src="life/walkathon.jpg" alt="My walking marathon">
+        </div>
+
+        <div class="life-content">
+            <span class="life-label">SPORTS & PARTICIPATION</span>
+            <h3>3.5 KM Walkathon</h3>
+
+            <p>
+                I successfully completed a 3.5-kilometer walkathon
+                presented by DIU Change Together Club on
+                14 December 2025.
+            </p>
+
+            <p>
+                It was a memorable experience that reminded me
+                of the importance of determination, consistency,
+                and staying active.
+            </p>
+            <a href="life/walkathon-certificate.jpg"
+               target="_blank" class="life-button">
+                View Participation Certificate ↗
+            </a>
+        </div>
+    </div>
+
+    <!-- COMMUNITY WORK -->
+    <div class="life-card">
+        <div class="life-image">
+            <img src="life/bondhushova.jpg"
+                 alt="Prothom Alo Bondhushova activities">
+        </div>
+
+        <div class="life-content">
+            <span class="life-label">COMMUNITY INVOLVEMENT</span>
+            <h3>Prothom Alo Bondhushova</h3>
+
+            <h4>Former Training Editor | Jhenaidah</h4>
+
+            <p>
+                I worked with Prothom Alo Bondhushova for around
+                one year as a Training Editor.
+            </p>
+
+            <p>
+                During this time, I participated in several activities,
+                including winter clothes distribution among people
+                in need, community gatherings, leadership training,
+                and other social programs.
+            </p>
+
+            <p>
+                These experiences helped me develop my communication,
+                teamwork, leadership, and social skills.
+            </p>
+        </div>
+    </div>
+
+    <!-- LANGUAGES -->
+    <section class="section languages-section" id="languages">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="section-tag">COMMUNICATION</span>
+                <h2>Languages I <span>Speak</span></h2>
+            </div>
+
+            <div class="language-list">
+                <div class="language-item">
+                    <span>Bangla</span>
+                    <span class="language-level">Native</span>
+                </div>
+
+                <div class="language-item">
+                    <span>English</span>
+                    <span class="language-level">Intermediate</span>
+                </div>
+
+                <div class="language-item">
+                    <span>Hindi</span>
+                    <span class="language-level">Intermediate</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section class="section contact-section" id="contact">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="section-tag">GET IN TOUCH</span>
+                <h2>Let's <span>Connect</span></h2>
+                <p>Have an idea, opportunity or just want to say hello? Feel free to reach out.</p>
+            </div>
+
+            <div class="contact-grid">
+
+                <a href="mailto:251-35-104@diu.edu.bd" class="contact-card">
+                    <i class="fas fa-envelope"></i>
+                    <h3>Email</h3>
+                    <p>Send me an email</p>
+                </a>
+
+                <a href="https://github.com/nisa-upo" target="_blank" rel="noopener noreferrer" class="contact-card">
+                    <i class="fab fa-github"></i>
+                    <h3>GitHub</h3>
+                    <p>Explore my repositories</p>
+                </a>
+
+                <a href="https://www.linkedin.com/in/nisa-hannan-4a6b6b323/" target="_blank" rel="noopener noreferrer" class="contact-card">
+                    <i class="fab fa-linkedin-in"></i>
+                    <h3>LinkedIn</h3>
+                    <p>Connect with me</p>
+                </a>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+
+            <a href="#home" class="logo">Nisa<span>.</span></a>
+
+            <p>Designed and developed with curiosity and creativity.</p>
+
+            <p class="copyright">
+                &copy; <span id="year"></span> Nisa Hannan. All rights reserved.
+            </p>
+
+            <a href="#home" class="back-to-top" aria-label="Back to top">
+                <i class="fas fa-arrow-up"></i>
+            </a>
+
+        </div>
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
